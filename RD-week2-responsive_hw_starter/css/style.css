@@ -142,3 +142,26 @@ header {
 .child:hover .label {
     display: block;
 } */
+ div {
+  display: inline-block;
+  width: 100%;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+@media (min-width: 772px) {
+  div {
+    width: 45%;
+    max-height: 30vh;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 998px) {
+  div {
+    width: 30%;
+  }
+}
