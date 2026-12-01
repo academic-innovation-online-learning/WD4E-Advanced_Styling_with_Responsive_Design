@@ -142,3 +142,28 @@ header {
 .child:hover .label {
     display: block;
 } */
+/* ===== Truy vấn #1: từ 772px (máy tính bảng) ===== */
+@media (min-width: 772px) {
+  .container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .container div {
+    width: 45%;
+  }
+
+  .container img {
+    max-height: 30vh;
+    width: auto;
+  }
+}
+
+/* ===== Truy vấn #2: từ 998px (màn hình lớn) ===== */
+@media (min-width: 998px) {
+  .container div {
+    width: 30%;
+  }
+}
